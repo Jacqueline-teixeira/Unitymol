@@ -1,0 +1,29 @@
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDEs e editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Dependências
+node_modules/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Build
+build/
+dist/
+*.o
+*.a
+
+# Logs
+*.log
+npm-debug.log*
