@@ -1,0 +1,5 @@
+REMARK H2O isolada
+HETATM   37  O   HOH B  37       2.235   1.969  25.047  1.00  0.00           O
+HETATM   38  H   HOH B  38       2.356   2.764  24.490  1.00  0.00           H
+HETATM   39  H   HOH B  39       2.281   1.228  24.414  1.00  0.00           H
+END

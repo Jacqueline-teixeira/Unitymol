@@ -1,0 +1,1230 @@
+MODEL        1
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A   1       2.235   1.969  25.047
+HETATM    2  H   HOH A   1       2.356   2.764  24.490
+HETATM    3  H   HOH A   1       2.281   1.228  24.414
+ENDMDL
+MODEL        2
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A   2       2.304   2.166  24.873
+HETATM    2  H   HOH A   2       2.425   2.961  24.316
+HETATM    3  H   HOH A   2       2.350   1.425  24.240
+ENDMDL
+MODEL        3
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A   3       2.373   2.360  24.699
+HETATM    2  H   HOH A   3       2.494   3.155  24.142
+HETATM    3  H   HOH A   3       2.419   1.619  24.066
+ENDMDL
+MODEL        4
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A   4       2.442   2.551  24.525
+HETATM    2  H   HOH A   4       2.563   3.346  23.968
+HETATM    3  H   HOH A   4       2.488   1.810  23.892
+ENDMDL
+MODEL        5
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A   5       2.511   2.737  24.351
+HETATM    2  H   HOH A   5       2.632   3.532  23.794
+HETATM    3  H   HOH A   5       2.557   1.996  23.718
+ENDMDL
+MODEL        6
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A   6       2.580   2.915  24.177
+HETATM    2  H   HOH A   6       2.701   3.710  23.620
+HETATM    3  H   HOH A   6       2.626   2.174  23.544
+ENDMDL
+MODEL        7
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A   7       2.649   3.084  24.003
+HETATM    2  H   HOH A   7       2.770   3.879  23.446
+HETATM    3  H   HOH A   7       2.695   2.343  23.370
+ENDMDL
+MODEL        8
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A   8       2.718   3.242  23.829
+HETATM    2  H   HOH A   8       2.839   4.037  23.272
+HETATM    3  H   HOH A   8       2.764   2.501  23.196
+ENDMDL
+MODEL        9
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A   9       2.787   3.388  23.655
+HETATM    2  H   HOH A   9       2.908   4.183  23.098
+HETATM    3  H   HOH A   9       2.833   2.647  23.022
+ENDMDL
+MODEL       10
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A  10       2.856   3.521  23.481
+HETATM    2  H   HOH A  10       2.977   4.316  22.924
+HETATM    3  H   HOH A  10       2.902   2.780  22.848
+ENDMDL
+MODEL       11
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A  11       2.925   3.639  23.307
+HETATM    2  H   HOH A  11       3.046   4.434  22.750
+HETATM    3  H   HOH A  11       2.971   2.898  22.674
+ENDMDL
+MODEL       12
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A  12       2.994   3.742  23.133
+HETATM    2  H   HOH A  12       3.115   4.537  22.576
+HETATM    3  H   HOH A  12       3.040   3.001  22.500
+ENDMDL
+MODEL       13
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A  13       3.063   3.828  22.959
+HETATM    2  H   HOH A  13       3.184   4.623  22.402
+HETATM    3  H   HOH A  13       3.109   3.087  22.326
+ENDMDL
+MODEL       14
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A  14       3.132   3.898  22.785
+HETATM    2  H   HOH A  14       3.253   4.693  22.228
+HETATM    3  H   HOH A  14       3.178   3.157  22.152
+ENDMDL
+MODEL       15
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A  15       3.201   3.950  22.611
+HETATM    2  H   HOH A  15       3.322   4.745  22.054
+HETATM    3  H   HOH A  15       3.247   3.209  21.978
+ENDMDL
+MODEL       16
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A  16       3.269   3.984  22.436
+HETATM    2  H   HOH A  16       3.390   4.779  21.879
+HETATM    3  H   HOH A  16       3.315   3.243  21.803
+ENDMDL
+MODEL       17
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A  17       3.338   4.001  22.262
+HETATM    2  H   HOH A  17       3.459   4.796  21.705
+HETATM    3  H   HOH A  17       3.384   3.260  21.629
+ENDMDL
+MODEL       18
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A  18       3.407   4.001  22.088
+HETATM    2  H   HOH A  18       3.528   4.796  21.531
+HETATM    3  H   HOH A  18       3.453   3.260  21.455
+ENDMDL
+MODEL       19
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A  19       3.476   3.983  21.914
+HETATM    2  H   HOH A  19       3.597   4.778  21.357
+HETATM    3  H   HOH A  19       3.522   3.242  21.281
+ENDMDL
+MODEL       20
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A  20       3.545   3.949  21.740
+HETATM    2  H   HOH A  20       3.666   4.744  21.183
+HETATM    3  H   HOH A  20       3.591   3.208  21.107
+ENDMDL
+MODEL       21
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A  21       3.614   3.900  21.566
+HETATM    2  H   HOH A  21       3.735   4.695  21.009
+HETATM    3  H   HOH A  21       3.660   3.159  20.933
+ENDMDL
+MODEL       22
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A  22       3.683   3.836  21.392
+HETATM    2  H   HOH A  22       3.804   4.631  20.835
+HETATM    3  H   HOH A  22       3.729   3.095  20.759
+ENDMDL
+MODEL       23
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A  23       3.752   3.759  21.218
+HETATM    2  H   HOH A  23       3.873   4.554  20.661
+HETATM    3  H   HOH A  23       3.798   3.018  20.585
+ENDMDL
+MODEL       24
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A  24       3.821   3.670  21.044
+HETATM    2  H   HOH A  24       3.942   4.465  20.487
+HETATM    3  H   HOH A  24       3.867   2.929  20.411
+ENDMDL
+MODEL       25
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A  25       3.890   3.570  20.870
+HETATM    2  H   HOH A  25       4.011   4.365  20.313
+HETATM    3  H   HOH A  25       3.936   2.829  20.237
+ENDMDL
+MODEL       26
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A  26       3.959   3.461  20.696
+HETATM    2  H   HOH A  26       4.080   4.256  20.139
+HETATM    3  H   HOH A  26       4.005   2.720  20.063
+ENDMDL
+MODEL       27
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A  27       4.028   3.345  20.522
+HETATM    2  H   HOH A  27       4.149   4.140  19.965
+HETATM    3  H   HOH A  27       4.074   2.604  19.889
+ENDMDL
+MODEL       28
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A  28       4.097   3.222  20.348
+HETATM    2  H   HOH A  28       4.218   4.017  19.791
+HETATM    3  H   HOH A  28       4.143   2.481  19.715
+ENDMDL
+MODEL       29
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A  29       4.166   3.097  20.174
+HETATM    2  H   HOH A  29       4.287   3.892  19.617
+HETATM    3  H   HOH A  29       4.212   2.356  19.541
+ENDMDL
+MODEL       30
+HETATM    1  PT  PT  A   1       0.000   0.000  15.000  1.00  0.00          PT
+HETATM    2  PT  PT  A   2       2.775   1.602  17.266  1.00  0.00          PT
+HETATM    3  PT  PT  A   3       1.730   0.118  19.188  1.00  0.00          PT
+HETATM    4  PT  PT  A   4       2.592   0.316  21.668  1.00  0.00          PT
+HETATM    5  PT  PT  A   5       1.387   2.403  15.000  1.00  0.00          PT
+HETATM    6  PT  PT  A   6       4.162   4.005  17.266  1.00  0.00          PT
+HETATM    7  PT  PT  A   7       0.402   2.435  18.080  1.00  0.00          PT
+HETATM    8  PT  PT  A   8       4.430   2.217  21.877  1.00  0.00          PT
+HETATM    9  PT  PT  A   9       2.775   4.806  15.000  1.00  0.00          PT
+HETATM   10  PT  PT  A  10       5.549   6.408  17.266  1.00  0.00          PT
+HETATM   11  PT  PT  A  11       2.362   3.874  19.132  1.00  0.00          PT
+HETATM   12  PT  PT  A  12       4.787   5.107  21.564  1.00  0.00          PT
+HETATM   13  PT  PT  A  13       2.775   0.000  15.000  1.00  0.00          PT
+HETATM   14  PT  PT  A  14       5.549   1.602  17.266  1.00  0.00          PT
+HETATM   15  PT  PT  A  15       4.292   0.572  19.582  1.00  0.00          PT
+HETATM   16  PT  PT  A  16       6.547   0.635  21.909  1.00  0.00          PT
+HETATM   17  PT  PT  A  17       4.162   2.403  15.000  1.00  0.00          PT
+HETATM   18  PT  PT  A  18       6.937   4.005  17.266  1.00  0.00          PT
+HETATM   19  PT  PT  A  19       5.156   3.224  19.539  1.00  0.00          PT
+HETATM   20  PT  PT  A  20       6.981   3.468  21.552  1.00  0.00          PT
+HETATM   21  PT  PT  A  21       5.549   4.806  15.000  1.00  0.00          PT
+HETATM   22  PT  PT  A  22       8.324   6.408  17.266  1.00  0.00          PT
+HETATM   23  PT  PT  A  23       6.657   5.475  19.575  1.00  0.00          PT
+HETATM   24  PT  PT  A  24       8.703   5.494  21.251  1.00  0.00          PT
+HETATM   25  PT  PT  A  25       5.549   0.000  15.000  1.00  0.00          PT
+HETATM   26  PT  PT  A  26       8.324   1.602  17.266  1.00  0.00          PT
+HETATM   27  PT  PT  A  27       7.430   1.669  19.712  1.00  0.00          PT
+HETATM   28  PT  PT  A  28       0.244   5.038  20.783  1.00  0.00          PT
+HETATM   29  PT  PT  A  29       6.937   2.403  15.000  1.00  0.00          PT
+HETATM   30  PT  PT  A  30       9.711   4.005  17.266  1.00  0.00          PT
+HETATM   31  PT  PT  A  31       9.507   3.283  20.023  1.00  0.00          PT
+HETATM   32  PT  PT  A  32       0.806   2.181  20.774  1.00  0.00          PT
+HETATM   33  PT  PT  A  33       8.324   4.806  15.000  1.00  0.00          PT
+HETATM   34  PT  PT  A  34      11.099   6.408  17.266  1.00  0.00          PT
+HETATM   35  PT  PT  A  35       9.977   0.652  19.592  1.00  0.00          PT
+HETATM   36  PT  PT  A  36       2.456   3.962  21.798  1.00  0.00          PT
+HETATM    1  O   HOH A  30       4.235   2.969  20.000
+HETATM    2  H   HOH A  30       4.356   3.764  19.443
+HETATM    3  H   HOH A  30       4.281   2.228  19.367
+ENDMDL

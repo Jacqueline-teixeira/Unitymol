@@ -1,0 +1,47 @@
+REMARK Sitios de adsorcao Pt111
+REMARK X = ontop, B = bridge
+HETATM    1  X   OTP A   1       1.730   0.118  19.638
+HETATM    2  X   OTP A   2       2.592   0.316  22.118
+HETATM    3  X   OTP A   3       4.430   2.217  22.327
+HETATM    4  X   OTP A   4       2.362   3.874  19.582
+HETATM    5  X   OTP A   5       4.787   5.107  22.014
+HETATM    6  X   OTP A   6       4.292   0.572  20.032
+HETATM    7  X   OTP A   7       6.547   0.635  22.359
+HETATM    8  X   OTP A   8       5.156   3.224  19.989
+HETATM    9  X   OTP A   9       6.981   3.468  22.002
+HETATM   10  X   OTP A  10       6.657   5.475  20.025
+HETATM   11  X   OTP A  11       8.703   5.494  21.701
+HETATM   12  X   OTP A  12       7.430   1.669  20.162
+HETATM   13  X   OTP A  13       0.244   5.038  21.233
+HETATM   14  X   OTP A  14       9.507   3.283  20.473
+HETATM   15  X   OTP A  15       0.806   2.181  21.224
+HETATM   16  X   OTP A  16       9.977   0.652  20.042
+HETATM   17  X   OTP A  17       2.456   3.962  22.248
+HETATM   18  B   BRG B  18       1.268   1.149  20.631
+HETATM   19  B   BRG B  19       3.511   1.266  22.422
+HETATM   20  B   BRG B  20       3.442   0.444  21.275
+HETATM   21  B   BRG B  21       1.699   1.248  21.871
+HETATM   22  B   BRG B  22       4.609   3.662  22.370
+HETATM   23  B   BRG B  23       4.361   1.394  21.380
+HETATM   24  B   BRG B  24       5.706   2.843  22.365
+HETATM   25  B   BRG B  25       3.759   3.549  19.985
+HETATM   26  B   BRG B  26       1.303   4.456  20.607
+HETATM   27  B   BRG B  27       1.584   3.027  20.603
+HETATM   28  B   BRG B  28       2.409   3.918  21.115
+HETATM   29  B   BRG B  29       4.972   4.165  21.201
+HETATM   30  B   BRG B  30       5.884   4.288  22.208
+HETATM   31  B   BRG B  31       5.722   5.291  21.219
+HETATM   32  B   BRG B  32       4.724   1.898  20.211
+HETATM   33  B   BRG B  33       6.764   2.052  22.381
+HETATM   34  B   BRG B  34       6.069   3.346  21.196
+HETATM   35  B   BRG B  35       5.907   4.349  20.207
+HETATM   36  B   BRG B  36       6.293   2.446  20.276
+HETATM   37  B   BRG B  37       6.819   4.472  21.214
+HETATM   38  B   BRG B  38       7.842   4.481  22.052
+HETATM   39  B   BRG B  39       8.244   3.376  21.438
+HETATM   40  B   BRG B  40       9.105   4.388  21.287
+HETATM   41  B   BRG B  41       8.703   1.160  20.302
+HETATM   42  B   BRG B  42       0.525   3.610  21.428
+HETATM   43  B   BRG B  43       1.350   4.500  21.940
+HETATM   44  B   BRG B  44       9.742   1.967  20.458
+END

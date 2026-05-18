@@ -1,0 +1,90 @@
+MODEL        1
+HETATM    1  O   MEP A   1       2.235   1.969  25.047
+ENDMDL
+MODEL        2
+HETATM    2  O   MEP A   2       2.304   2.166  24.873
+ENDMDL
+MODEL        3
+HETATM    3  O   MEP A   3       2.373   2.360  24.699
+ENDMDL
+MODEL        4
+HETATM    4  O   MEP A   4       2.442   2.551  24.525
+ENDMDL
+MODEL        5
+HETATM    5  O   MEP A   5       2.511   2.737  24.351
+ENDMDL
+MODEL        6
+HETATM    6  O   MEP A   6       2.580   2.915  24.177
+ENDMDL
+MODEL        7
+HETATM    7  O   MEP A   7       2.649   3.084  24.003
+ENDMDL
+MODEL        8
+HETATM    8  O   MEP A   8       2.718   3.242  23.829
+ENDMDL
+MODEL        9
+HETATM    9  O   MEP A   9       2.787   3.388  23.655
+ENDMDL
+MODEL       10
+HETATM   10  O   MEP A  10       2.856   3.521  23.481
+ENDMDL
+MODEL       11
+HETATM   11  O   MEP A  11       2.925   3.639  23.307
+ENDMDL
+MODEL       12
+HETATM   12  O   MEP A  12       2.994   3.742  23.133
+ENDMDL
+MODEL       13
+HETATM   13  O   MEP A  13       3.063   3.828  22.959
+ENDMDL
+MODEL       14
+HETATM   14  O   MEP A  14       3.132   3.898  22.785
+ENDMDL
+MODEL       15
+HETATM   15  O   MEP A  15       3.201   3.950  22.611
+ENDMDL
+MODEL       16
+HETATM   16  O   MEP A  16       3.269   3.984  22.436
+ENDMDL
+MODEL       17
+HETATM   17  O   MEP A  17       3.338   4.001  22.262
+ENDMDL
+MODEL       18
+HETATM   18  O   MEP A  18       3.407   4.001  22.088
+ENDMDL
+MODEL       19
+HETATM   19  O   MEP A  19       3.476   3.983  21.914
+ENDMDL
+MODEL       20
+HETATM   20  O   MEP A  20       3.545   3.949  21.740
+ENDMDL
+MODEL       21
+HETATM   21  O   MEP A  21       3.614   3.900  21.566
+ENDMDL
+MODEL       22
+HETATM   22  O   MEP A  22       3.683   3.836  21.392
+ENDMDL
+MODEL       23
+HETATM   23  O   MEP A  23       3.752   3.759  21.218
+ENDMDL
+MODEL       24
+HETATM   24  O   MEP A  24       3.821   3.670  21.044
+ENDMDL
+MODEL       25
+HETATM   25  O   MEP A  25       3.890   3.570  20.870
+ENDMDL
+MODEL       26
+HETATM   26  O   MEP A  26       3.959   3.461  20.696
+ENDMDL
+MODEL       27
+HETATM   27  O   MEP A  27       4.028   3.345  20.522
+ENDMDL
+MODEL       28
+HETATM   28  O   MEP A  28       4.097   3.222  20.348
+ENDMDL
+MODEL       29
+HETATM   29  O   MEP A  29       4.166   3.097  20.174
+ENDMDL
+MODEL       30
+HETATM   30  O   MEP A  30       4.235   2.969  20.000
+ENDMDL
